@@ -1,0 +1,154 @@
+apiVersion: v1
+entries:
+  eric-cnom-server:
+  - apiVersion: v2
+    appVersion: h2e1520fa5d
+    created: "2026-06-08T15:00:19.22538217+02:00"
+    description: CNOM Server - a monitoring service to visualize and explore Pod status,
+      metrics in PM Server, logs in Search Engine and active alarms in Alarm Handler,
+      and more.
+    digest: f0cb5b017a94295c1c1853146de5010c17efad6eaadbd7cc1598142088705dae
+    name: eric-cnom-server
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/eric-cnom-server-2.11.3+4.tgz
+    version: 2.11.3+4
+  filebeat:
+  - apiVersion: v1
+    appVersion: 7.12.1
+    created: "2026-06-08T15:00:19.241322862+02:00"
+    description: Official Elastic helm chart for Filebeat
+    digest: 5838058fe06372390dc335900a7707109cc7287a84164ca245d395af1f9c0a79
+    home: https://github.com/elastic/helm-charts
+    icon: https://helm.elastic.co/icons/beats.png
+    maintainers:
+    - email: helm-charts@elastic.co
+      name: Elastic
+    name: filebeat
+    sources:
+    - https://github.com/elastic/beats
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/filebeat-7.12.1.tgz
+    version: 7.12.1
+  metrics-server:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
+          description: "Added default Metrics Server resource requests."
+        - kind: changed
+          description: "Updated the Metrics Server OCI image to v0.6.3."
+        - kind: changed
+          description: "Updated the addon resizer OCI image to v1.8.19."
+        - kind: changed
+          description: "Changed the default addon resizer nanny resource configuration to match the documented Metrics Server autoscaling values."
+    apiVersion: v2
+    appVersion: 0.6.4
+    created: "2026-06-08T15:00:19.260718646+02:00"
+    description: Metrics Server is a scalable, efficient source of container resource
+      metrics for Kubernetes built-in autoscaling pipelines.
+    digest: 29ac2b996032ca5bd236de7e2f58d6a7fefa30f7c2c581578fb440a55a71d1be
+    home: https://github.com/kubernetes-sigs/metrics-server
+    icon: https://avatars.githubusercontent.com/u/36015203?s=400&v=4
+    keywords:
+    - kubernetes
+    - metrics-server
+    - metrics
+    maintainers:
+    - name: stevehipwell
+      url: https://github.com/stevehipwell
+    - name: krmichel
+      url: https://github.com/krmichel
+    - name: endrec
+      url: https://github.com/endrec
+    name: metrics-server
+    sources:
+    - https://github.com/kubernetes-sigs/metrics-server
+    type: application
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/metrics-server-3.11.0.tgz
+    version: 3.11.0
+  opensearch:
+  - apiVersion: v2
+    appVersion: 2.12.0
+    created: "2026-06-08T15:00:19.285427427+02:00"
+    description: A Helm chart for OpenSearch
+    digest: cc6880c666277cb15c47eeb393df6dd666bd8ebc2c7a775a7e77383684a38ec7
+    home: https://opensearch.org
+    maintainers:
+    - name: DandyDeveloper
+    - name: bbarani
+    - name: gaiksaya
+    - name: peterzhuamazon
+    - name: prudhvigodithi
+    - name: TheAlgo
+    name: opensearch
+    sources:
+    - https://github.com/opensearch-project/opensearch
+    - https://github.com/opensearch-project/helm-charts
+    type: application
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/opensearch-2.18.0.tgz
+    version: 2.18.0
+  opensearch-dashboards:
+  - apiVersion: v2
+    appVersion: 2.12.0
+    created: "2026-06-08T15:00:19.303390957+02:00"
+    description: A Helm chart for OpenSearch Dashboards
+    digest: 76714a05a8f6f934df4003460c800ca58a721f9126e88b27b800c5ab655e5b6d
+    maintainers:
+    - name: DandyDeveloper
+    - name: bbarani
+    - name: gaiksaya
+    - name: peterzhuamazon
+    - name: prudhvigodithi
+    - name: TheAlgo
+    name: opensearch-dashboards
+    type: application
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/opensearch-dashboards-2.16.1.tgz
+    version: 2.16.1
+  udr-grafana:
+  - apiVersion: v1
+    created: "2026-06-08T15:00:19.354241671+02:00"
+    description: helm chart for Grafana
+    digest: db6ca87b3e67a455c01de9090b0654ebb0322252919352e152b84588af71aef3
+    name: udr-grafana
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/udr-grafana-0.0.69.tgz
+    version: 0.0.69
+  victoria-metrics-single:
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/changes: '- bump version of VM components to [v1.97.1](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.97.1)'
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Sources
+          url: https://github.com/VictoriaMetrics/helm-charts
+        - name: Charts repo
+          url: https://victoriametrics.github.io/helm-charts/
+        - name: Docs
+          url: https://docs.victoriametrics.com/Single-server-VictoriaMetrics.html
+    apiVersion: v1
+    appVersion: v1.97.1
+    created: "2026-06-08T15:00:19.376114637+02:00"
+    description: Victoria Metrics Single version - high-performance, cost-effective
+      and scalable TSDB, long-term remote storage for Prometheus
+    digest: 756ff14aa4e0a2109bd4bbbca0ccc29bd1697aec1e19bd96c1ad2639aeb27d01
+    keywords:
+    - victoriametrics
+    - vmsingle
+    - single
+    - monitoring
+    - kubernetes
+    - observability
+    - tsdb
+    - metrics
+    - metricsql
+    - timeseries
+    kubeVersion: '>=1.23.0-0'
+    name: victoria-metrics-single
+    sources:
+    - https://github.com/VictoriaMetrics/helm-charts
+    urls:
+    - https://github.com/bySebas16/eric-udr-sota/victoria-metrics-single-0.9.15.tgz
+    version: 0.9.15
+generated: "2026-06-08T15:00:19.195462324+02:00"
