@@ -113,7 +113,7 @@ entries:
     digest: db6ca87b3e67a455c01de9090b0654ebb0322252919352e152b84588af71aef3
     name: udr-grafana
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/udr-grafana-0.0.69.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/udr-grafana-0.0.69.tgz
     version: 0.0.69
   victoria-metrics-single:
   - annotations:
