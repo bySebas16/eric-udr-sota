@@ -10,7 +10,7 @@ entries:
     digest: f0cb5b017a94295c1c1853146de5010c17efad6eaadbd7cc1598142088705dae
     name: eric-cnom-server
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/eric-cnom-server-2.11.3+4.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/eric-cnom-server-2.11.3+4.tgz
     version: 2.11.3+4
   filebeat:
   - apiVersion: v1
@@ -27,7 +27,7 @@ entries:
     sources:
     - https://github.com/elastic/beats
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/filebeat-7.12.1.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/filebeat-7.12.1.tgz
     version: 7.12.1
   metrics-server:
   - annotations:
@@ -64,7 +64,7 @@ entries:
     - https://github.com/kubernetes-sigs/metrics-server
     type: application
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/metrics-server-3.11.0.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/metrics-server-3.11.0.tgz
     version: 3.11.0
   opensearch:
   - apiVersion: v2
@@ -86,7 +86,7 @@ entries:
     - https://github.com/opensearch-project/helm-charts
     type: application
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/opensearch-2.18.0.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/opensearch-2.18.0.tgz
     version: 2.18.0
   opensearch-dashboards:
   - apiVersion: v2
@@ -104,7 +104,7 @@ entries:
     name: opensearch-dashboards
     type: application
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/opensearch-dashboards-2.16.1.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/opensearch-dashboards-2.16.1.tgz
     version: 2.16.1
   udr-grafana:
   - apiVersion: v1
@@ -149,6 +149,6 @@ entries:
     sources:
     - https://github.com/VictoriaMetrics/helm-charts
     urls:
-    - https://github.com/bySebas16/eric-udr-sota/victoria-metrics-single-0.9.15.tgz
+    - https://raw.githubusercontent.com/bySebas16/eric-udr-sota/main/charts/victoria-metrics-single-0.9.15.tgz
     version: 0.9.15
 generated: "2026-06-08T15:00:19.195462324+02:00"
